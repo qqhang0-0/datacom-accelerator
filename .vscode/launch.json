@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Kudos: Run API Server",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "kudos",
+      "args": ["--reload"],
+      "cwd": "${workspaceFolder}/datacom-kudos-system",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Kudos: Run pytest",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["tests", "-v"],
+      "cwd": "${workspaceFolder}/datacom-kudos-system",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
